@@ -1,0 +1,1 @@
+# Paperclip_accounting_plugin
